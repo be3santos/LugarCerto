@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Plataforma de ingressos
 
 Plataforma de venda de ingressos com assentos marcados. Esta primeira etapa prepara a base do backend; as funcionalidades de negócio serão implementadas nas próximas fases.
@@ -37,3 +38,7 @@ A aplicação inicia em `http://localhost:8080`. Para executar os testes, com Do
 ```
 
 O projeto usa Testcontainers nos testes e, por isso, o Docker precisa estar em execução. Não versione `.env` nem credenciais reais.
+=======
+# LugarCerto
+Venda de ingressos com assentos marcados, reserva temporária e proteção contra venda duplicada. Java, Spring Boot e React.
+>>>>>>> origin/main
